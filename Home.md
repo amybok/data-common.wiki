@@ -8,3 +8,5 @@
 
 [5. Dev logs](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Dev-logs)
 
+[6. Known issues](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Known-issues)
+
