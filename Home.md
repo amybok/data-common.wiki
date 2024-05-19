@@ -10,3 +10,5 @@
 
 [6. Known issues](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Known-issues)
 
+[7. Command line interface](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Command-line-interface)
+
